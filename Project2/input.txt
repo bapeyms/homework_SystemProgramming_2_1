@@ -1,0 +1,13 @@
+Youll notice that while Web Service APIs provide a service to other software, they dont (typically) 
+interact with hardware in order to expose abstractions over it. However there are applications that fall within a middle grey area. 
+The ones that come to mind are high performance computing applications and embedded software.
+High performance computing (HPC) applications, such as real-time trading on stock exchanges,
+dont typically expose a platform, but it is common for them to write code that interfaces directly with hardware. 
+An example would be bypassing the networking stack offered by the kernel and implementing their own networking stack talking directly to the NIC(s). 
+In this way we can see how HPC software shares many similarities with systems software,
+by interacting directly with hardware in order to provide the needed performance gains.
+Embedded software development also shares many similarities with systems software in that
+code is written to directly interface with hardware. 
+However, any abstractions provided are typically consumed by the same software and could not be considered a platform.
+Its important to note applications that share similarities with our definition of system software since 
+youll likely see those applications/jobs described in these terms (systems software, systems engineers, etc.)
